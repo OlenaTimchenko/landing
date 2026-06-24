@@ -5,12 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Олена Тімченко | Експерт з Google & Meta Ads для E-commerce</title>
     
-    <!-- Google Fonts з явною підтримкою кирилиці -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
     
-    <!-- Tailwind CSS та FontAwesome іконки -->
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -49,7 +47,6 @@
 </head>
 <body class="bg-slate-50 text-slate-900">
 
-    <!-- Navigation -->
     <nav class="fixed w-full z-50 glass-nav">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16 items-center">
@@ -61,6 +58,7 @@
                         <a href="#about" class="hover:text-blue-600 transition">Про мене</a>
                         <a href="#services" class="hover:text-blue-600 transition">Послуги</a>
                         <a href="#cases" class="hover:text-blue-600 transition">Кейси</a>
+                        <a href="#privacy" class="hover:text-blue-600 transition">Конфіденційність</a>
                         <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Консультація</a>
                     </div>
                 </div>
@@ -68,7 +66,6 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
     <section class="pt-32 pb-20 hero-gradient">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <div class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide text-blue-600 uppercase bg-blue-50 rounded-full">
@@ -93,7 +90,6 @@
         </div>
     </section>
 
-    <!-- USP Section -->
     <section id="about" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-3 gap-8">
@@ -122,56 +118,71 @@
         </div>
     </section>
 
-    <!-- Services -->
     <section id="services" class="py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 class="text-3xl font-bold text-center mb-16">Мої послуги</h2>
-            <div class="grid md:grid-cols-2 gap-12">
-                <!-- Google Ads -->
-                <div class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100">
-                    <h3 class="text-2xl font-bold mb-6 flex items-center">
-                        <i class="fab fa-google text-blue-500 mr-3"></i> Google Ads
-                    </h3>
-                    <ul class="space-y-4">
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
-                            <span>Performance Max та Merchant Center</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
-                            <span>Пошукова реклама за цільовими запитами</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
-                            <span>Динамічний ремаркетинг</span>
-                        </li>
-                    </ul>
+            <h2 class="text-3xl font-bold text-center mb-16">Послуги та інструменти</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 flex items-center">
+                            <i class="fab fa-google text-blue-500 mr-3"></i> Google Ads
+                        </h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                                <span>Performance Max та Merchant Center</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                                <span>Пошукова реклама за запитами</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                                <span>Динамічний ремаркетинг</span>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-                <!-- Meta Ads -->
-                <div class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100">
-                    <h3 class="text-2xl font-bold mb-6 flex items-center">
-                        <i class="fab fa-facebook text-blue-700 mr-3"></i> Facebook & Instagram
-                    </h3>
-                    <ul class="space-y-4">
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
-                            <span>Продажі через каталог (Sales Ads)</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
-                            <span>Розробка креативів, що конвертують</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
-                            <span>Тестування та масштабування зв'язок</span>
-                        </li>
-                    </ul>
+                
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 flex items-center">
+                            <i class="fab fa-facebook text-blue-700 mr-3"></i> Meta Ads
+                        </h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                                <span>Продажі через каталог (Sales Ads)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                                <span>Розробка креативів, що конвертують</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-blue-500 mt-1 mr-3"></i>
+                                <span>Тестування та масштабування</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm border-2 border-purple-100 flex flex-col justify-between bg-gradient-to-b from-white to-purple-50/30">
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 flex items-center text-purple-900">
+                            <i class="fas fa-calculator text-purple-600 mr-3"></i> Калькулятор ROI
+                        </h3>
+                        <p class="text-slate-600 mb-6 leading-relaxed">
+                            Простий інструмент для швидкого розрахунку окупності реклами (ROAS) та витрат на маркетинг (cost of running ads). Допомагає e-commerce бізнесу за секунду порахувати, чи приносить реклама чистий прибуток.
+                        </p>
+                    </div>
+                    <a href="https://adscalculator.lovable.app" target="_blank" class="w-full text-center px-5 py-3 bg-purple-600 text-white rounded-xl font-semibold hover:bg-purple-700 transition inline-flex items-center justify-center gap-2">
+                        Порахувати ROI <i class="fas fa-external-link-alt text-xs"></i>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Cases -->
     <section id="cases" class="py-20 bg-slate-900 text-white rounded-[3rem] mx-4">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center mb-16">
@@ -179,7 +190,6 @@
                 <p class="text-slate-400">Реальні кейси моїх клієнтів</p>
             </div>
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Case 1 -->
                 <div class="bg-slate-800 p-8 rounded-2xl">
                     <div class="text-blue-400 font-bold mb-2">Ніша: Одяг</div>
                     <div class="text-3xl font-bold mb-4">x3 Продажі</div>
@@ -189,7 +199,6 @@
                         <span class="font-bold text-green-400">650%</span>
                     </div>
                 </div>
-                <!-- Case 2 -->
                 <div class="bg-slate-800 p-8 rounded-2xl">
                     <div class="text-blue-400 font-bold mb-2">Ніша: Техніка</div>
                     <div class="text-3xl font-bold mb-4">+140% Оборот</div>
@@ -199,7 +208,6 @@
                         <span class="font-bold text-green-400">520%</span>
                     </div>
                 </div>
-                <!-- Case 3 -->
                 <div class="bg-slate-800 p-8 rounded-2xl">
                     <div class="text-blue-400 font-bold mb-2">Ніша: Дім</div>
                     <div class="text-3xl font-bold mb-4">Стабільний ріст</div>
@@ -213,7 +221,6 @@
         </div>
     </section>
 
-    <!-- FAQ -->
     <section class="py-20">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="text-3xl font-bold text-center mb-12">Питання та відповіді</h2>
@@ -230,7 +237,6 @@
         </div>
     </section>
 
-    <!-- Contact Form/CTA -->
     <section id="contact" class="py-20 bg-blue-600 text-white">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 class="text-4xl font-bold mb-6">Готові збільшити прибуток?</h2>
@@ -253,8 +259,59 @@
         </div>
     </section>
 
-    <footer class="py-10 text-center text-slate-500 text-sm">
-        &copy; 2026 Олена Тімченко. Всі права захищені. Спеціалізація на E-commerce рекламі.
+    <section id="privacy" class="py-16 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-2xl font-bold mb-8 text-center text-slate-800">Privacy Policy / Політика конфіденційності</h2>
+            <div class="grid md:grid-cols-2 gap-8 text-xs text-slate-600 leading-relaxed bg-white p-6 rounded-2xl shadow-sm">
+                <div class="border-b md:border-b-0 md:border-r border-slate-200 pb-6 md:pb-0 md:pr-8">
+                    <h3 class="font-bold text-sm mb-2 text-slate-900">Privacy Policy for Olena Timchenko Portfolio & Tools</h3>
+                    <p class="italic mb-4">Last updated: June 2026</p>
+                    
+                    <p class="font-semibold mt-3 mb-1">1. General Information</p>
+                    <p>This Privacy Policy explains how FOP Timchenko Olena Anatoliivna ("we", "our", or "us") handles data on this portfolio website and our associated interactive tools, including the Advertising ROI Calculator hosted at <span class="underline">adscalculator.lovable.app</span>.</p>
+                    
+                    <p class="font-semibold mt-3 mb-1">2. Data Collection and Use</p>
+                    <ul class="list-disc pl-4 space-y-1">
+                        <li><strong>Portfolio Website:</strong> We do not automatically collect or store any personal data from visitors on this landing page.</li>
+                        <li><strong>ROI Calculator Tool:</strong> Our interactive calculator operates entirely client-side. Any business margins, advertising costs, or revenue figures you input are processed strictly within your browser sessions to calculate marketing performance. We <strong>do not</strong> collect, store, transmit, or share any financial or personal data inputted into the calculator.</li>
+                    </ul>
+                    
+                    <p class="font-semibold mt-3 mb-1">3. Third-Party Services</p>
+                    <p>Our marketing tools may interact with Google Ads API services strictly to facilitate professional marketing analysis and campaign optimization as authorized by the user. No personal data is stored or repurposed for external marketing.</p>
+                    
+                    <p class="font-semibold mt-3 mb-1">4. Contact Us</p>
+                    <p>If you have any questions about this Privacy Policy, please contact us via email: <strong>timchenko.ads@gmail.com</strong>.</p>
+                </div>
+
+                <div class="pt-6 md:pt-0 md:pl-2">
+                    <h3 class="font-bold text-sm mb-2 text-slate-900">Політика конфіденційності для портфоліо та інструментів Олени Тімченко</h3>
+                    <p class="italic mb-4">Останнє оновлення: Червень 2026</p>
+                    
+                    <p class="font-semibold mt-3 mb-1">1. Загальна інформація</p>
+                    <p>Ця Політика конфіденційності пояснює, як ФОП Тімченко Олена Анатоліївна («ми», «наш» або «нас») обробляє дані на цьому веб-сайті портфоліо та в пов'язаних інтерактивних інструментах, включаючи рекламний ROI-калькулятор, розміщений за адресою <span class="underline">adscalculator.lovable.app</span>.</p>
+                    
+                    <p class="font-semibold mt-3 mb-1">2. Збір та використання даних</p>
+                    <ul class="list-disc pl-4 space-y-1">
+                        <li><strong>Веб-сайт портфоліо:</strong> Ми не збираємо і не зберігаємо автоматично жодних персональних даних відвідувачів на цій цільовій сторінці (лендінгу).</li>
+                        <li><strong>Інструмент ROI-калькулятора:</strong> Наш інтерактивний калькулятор працює повністю на стороні клієнта (у вашому браузері). Будь-які бізнес-показники, маржа, витрати на рекламу або цифри доходу, які ви вводите, обробляються виключно в межах вашої браузерної сесії. Ми <strong>не збираємо</strong>, не зберігаємо, не передаємо та не поширюємо жодних фінансових чи персональних даних, введених у калькулятор.</li>
+                    </ul>
+                    
+                    <p class="font-semibold mt-3 mb-1">3. Сторонні сервіси</p>
+                    <p>Наші маркетингові інструменти можуть взаємодіяти зі службами Google Ads API виключно для полегшення професійного маркетингового аналізу та оптимізації рекламних кампаній за дозволом користувача. Жодні персональні дані не зберігаються і не використовуються для стороннього маркетингу.</p>
+                    
+                    <p class="font-semibold mt-3 mb-1">4. Контакти</p>
+                    <p>Якщо у вас виникли запитання щодо цієї Політики конфіденційності, будь ласка, зв'яжіться з нами електронною поштою: <strong>timchenko.ads@gmail.com</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-slate-500 text-xs bg-slate-200/50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 space-y-2">
+            <p class="font-semibold text-slate-700">Юридична особа / Legal Entity: ФОП Тімченко Олена Анатоліївна (FOP Timchenko Olena Anatoliivna)</p>
+            <p>Контактний Email: timchenko.ads@gmail.com | Локація: Київ, Україна (Kyiv, Ukraine)</p>
+            <p class="pt-2">&copy; 2026 Олена Тімченко. Всі права захищені. Спеціалізація на E-commerce рекламі.</p>
+        </div>
     </footer>
 
 </body>
