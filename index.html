@@ -243,7 +243,7 @@
             <p class="text-xl text-blue-100 mb-10">
                 Залиште заявку на безкоштовний аудит або напишіть мені в месенджер.
             </p>
-            <form action="https://formsubmit.co/af71fd08952ed362f99534e3b0934ec9" method="POST" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 mb-10 text-left max-w-xl mx-auto shadow-xl">
+            <form id="lead-form" action="https://formsubmit.co/af71fd08952ed362f99534e3b0934ec9" method="POST" class="bg-white text-slate-800 rounded-3xl p-6 sm:p-8 mb-10 text-left max-w-xl mx-auto shadow-xl">
                 <input type="hidden" name="_subject" value="Нова заявка з лендінгу">
                 <input type="hidden" name="_next" value="https://olenatimchenko.com/thank-you-page.html">
                 <input type="hidden" name="_captcha" value="false">
@@ -260,6 +260,25 @@
                 </button>
                 <p class="text-xs text-slate-500 mt-3 text-center">Надсилаючи форму, ви погоджуєтесь з <a href="#privacy" class="underline">політикою конфіденційності</a>.</p>
             </form>
+            <script>
+                (function () {
+                    var form = document.getElementById('lead-form');
+                    var msgs = [
+                        'Надсилаємо… швидше, ніж Google схвалює оголошення 😅',
+                        'Голуб із заявкою вже в дорозі 🕊️',
+                        'Ще трохи… інтернет теж хоче відпочити'
+                    ];
+                    form.addEventListener('submit', function (e) {
+                        var btn = form.querySelector('button[type="submit"]');
+                        if (btn.disabled) { e.preventDefault(); return; }
+                        setTimeout(function () { btn.disabled = true; }, 0);
+                        btn.classList.add('opacity-80', 'cursor-wait');
+                        var k = 0;
+                        btn.textContent = msgs[0];
+                        setInterval(function () { k = (k + 1) % msgs.length; btn.textContent = msgs[k]; }, 3500);
+                    });
+                })();
+            </script>
             <div class="flex flex-col sm:flex-row justify-center gap-6">
                 <a href="https://t.me/Timchenko_elena" target="_blank" class="px-10 py-5 bg-white text-blue-600 rounded-2xl font-bold text-xl hover:bg-blue-50 transition">
                     Написати в Telegram
